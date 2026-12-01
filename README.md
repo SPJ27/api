@@ -1,8 +1,7 @@
 # API
 
-A small personal API service for the general-purpose endpoints I reuse across my web apps: fetching my Hackatime stats, calling AI models, uploading files to the Hack Club CDN, and more.
+This is a personal api service that I am building to build reusable APIs. It only has a few APIs for now, but I am working on some other integrations. 
 
-Right now only one endpoint is live. As I add endpoints that expose sensitive data, I'll restrict public usage.
 
 ## Stack
 
@@ -74,8 +73,9 @@ Returns my all-time Hackatime coding stats.
 
 `languages` is sorted by `total_seconds` (descending) and includes every language Hackatime has tracked.
 
-## Roadmap
+## More featurs
 
-- [ ] AI model access
-- [ ] File uploads to the Hack Club CDN
-- [ ] Restrict public access for endpoints that return sensitive data
+ - Getting all of my repo stats
+ - Uploading to hack club cdn
+ - AI models
+ - Adding Public and Private endpoints

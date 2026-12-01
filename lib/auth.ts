@@ -4,8 +4,6 @@ import {db} from "@/db/index"
 import * as schema from "../db/schema";
 import { apiKey } from "@better-auth/api-key";
 
-
-
 export const auth = betterAuth({
   plugins: [
     apiKey()
