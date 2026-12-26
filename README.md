@@ -1,36 +1,31 @@
 # API
 
-This is a personal api service that I am building to build reusable APIs. It only has a few APIs for now, but I am working on some other integrations. 
-
+This is a personal api service that I am building to build reusable APIs. It only has a few APIs for now, but I am working on some other integrations.
 
 ## Stack
 
-- [Next.js](https://nextjs.org/)
-- [Better Auth](https://www.better-auth.com/) with GitHub sign-in
-- [Tailwind CSS](https://tailwindcss.com/)
+- Next.js
+- Tailwind
+- Better Auth
 
 ## Authentication
 
-Generate the key at [api.sakshamjain.dev](https://api.sakshamjain.dev).
-Send the key in the `x-api-key` header on every request:
+generate the key at [api.sakshamjain.dev](https://api.sakshamjain.dev).
+send the key in the `x-api-key` header on every request:
 
 ```bash
 curl -H "x-api-key: YOUR_API_KEY" https://api.sakshamjain.dev/api/hackatime/stats
 ```
 
-Requests without a valid, unexpired key are rejected.
-
 ## Endpoints
 
 ### `GET /api/hackatime/stats`
 
-Returns my all-time Hackatime coding stats.
+returns all time hackatime stats
 
 **Headers**
 
-| Header      | Required | Description  |
-| ----------- | -------- | ------------ |
-| `x-api-key` | * yes      | Your API key |
+ - x-api-key: put in your api key
 
 **Response** (languages list shortened)
 
@@ -71,11 +66,9 @@ Returns my all-time Hackatime coding stats.
 }
 ```
 
-`languages` is sorted by `total_seconds` (descending) and includes every language Hackatime has tracked.
-
 ## More featurs
 
- - Getting all of my repo stats
- - Uploading to hack club cdn
- - AI models
- - Adding Public and Private endpoints
+ [ ] Getting all of my repo stats
+ [ ] Uploading to hack club cdn
+ [ ] AI models
+ [ ] Adding Public and Private endpoints
