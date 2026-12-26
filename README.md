@@ -13,13 +13,9 @@ This is a personal api service that I am building to build reusable APIs. It onl
 generate the key at [api.sakshamjain.dev](https://api.sakshamjain.dev).
 send the key in the `x-api-key` header on every request:
 
-```bash
-curl -H "x-api-key: YOUR_API_KEY" https://api.sakshamjain.dev/api/hackatime/stats
-```
-
 ## Endpoints
 
-### `GET /api/hackatime/stats`
+`GET /api/hackatime/stats`
 
 returns all time hackatime stats
 
@@ -65,6 +61,23 @@ returns all time hackatime stats
   }
 }
 ```
+
+## How to run locally
+
+1. ```bash
+ git clone https://github.com/SPJ27/api
+ ```
+2. ```bash
+cd ./api
+```
+3. ```bash
+npm i
+```
+4. ```
+npm run dev
+```
+
+your app is started at [localhost](http://localhost:3000)
 
 ## More featurs
 
