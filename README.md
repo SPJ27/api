@@ -64,18 +64,10 @@ returns all time hackatime stats
 
 ## How to run locally
 
-1. ```bash
- git clone https://github.com/SPJ27/api
- ```
-2. ```bash
-cd ./api
-```
-3. ```bash
-npm i
-```
-4. ```
-npm run dev
-```
+1. ``` git clone https://github.com/SPJ27/api ```
+2. ``` cd ./api```
+3. ```  npm i ```
+4. ``` npm run dev ```
 
 your app is started at [localhost](http://localhost:3000)
 
